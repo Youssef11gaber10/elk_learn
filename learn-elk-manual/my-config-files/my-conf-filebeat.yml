@@ -1,0 +1,9 @@
+filebeat.inputs:
+  - type: filestream
+    paths:
+#      - "/home/gaber/learn-elk/learn-elk-manual/logstash-tutorial-dataset.txt"
+       - "/home/gaber/learn-elk/learn-elk-manual/java-app-log/spring-log.log"	
+#output.console:
+#  pretty: true
+output.logstash:
+  hosts: ["localhost:5044"]

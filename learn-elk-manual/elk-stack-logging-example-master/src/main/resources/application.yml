@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ELK-STACK-EXAMPLE
+
+server:
+  port: 9898
+logging:
+  file:
+    name: /home/gaber/learn-elk/learn-elk-manual/java-app-log/spring-log.log

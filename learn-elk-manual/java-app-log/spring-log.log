@@ -1,0 +1,60 @@
+2026-05-24 08:26:12.486  INFO 106029 --- [main] c.j.elk.ElkStackExampleApplicationTests  : Starting ElkStackExampleApplicationTests on gaber-server with PID 106029 (started by gaber in /home/gaber/learn-elk/learn-elk-manual/elk-stack-logging-example-master)
+2026-05-24 08:26:12.488  INFO 106029 --- [main] c.j.elk.ElkStackExampleApplicationTests  : No active profile set, falling back to default profiles: default
+2026-05-24 08:26:13.398  INFO 106029 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-05-24 08:26:13.577  INFO 106029 --- [main] c.j.elk.ElkStackExampleApplicationTests  : Started ElkStackExampleApplicationTests in 1.403 seconds (JVM running for 2.212)
+2026-05-24 08:26:13.888  INFO 106029 --- [SpringContextShutdownHook] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'
+2026-05-24 08:30:09.770  INFO 109897 --- [main] c.j.elk.ElkStackExampleApplication       : Starting ElkStackExampleApplication on gaber-server with PID 109897 (/home/gaber/learn-elk/learn-elk-manual/elk-stack-logging-example-master/target/classes started by gaber in /home/gaber/learn-elk/learn-elk-manual/elk-stack-logging-example-master)
+2026-05-24 08:30:09.772  INFO 109897 --- [main] c.j.elk.ElkStackExampleApplication       : No active profile set, falling back to default profiles: default
+2026-05-24 08:30:10.498  INFO 109897 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9898 (http)
+2026-05-24 08:30:10.539  INFO 109897 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-24 08:30:10.540  INFO 109897 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.33]
+2026-05-24 08:30:10.647  INFO 109897 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-24 08:30:10.648  INFO 109897 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 836 ms
+2026-05-24 08:30:10.754  INFO 109897 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-05-24 08:30:10.879  INFO 109897 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9898 (http) with context path ''
+2026-05-24 08:30:10.881  INFO 109897 --- [main] c.j.elk.ElkStackExampleApplication       : Started ElkStackExampleApplication in 1.464 seconds (JVM running for 1.721)
+2026-05-24 08:31:54.295  INFO 109897 --- [http-nio-9898-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-24 08:31:54.295  INFO 109897 --- [http-nio-9898-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-24 08:31:54.301  INFO 109897 --- [http-nio-9898-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-05-24 08:31:54.331  INFO 109897 --- [http-nio-9898-exec-1] c.j.elk.ElkStackExampleApplication       : user found : User(id=1, name=John)
+2026-05-24 08:31:59.464  INFO 109897 --- [http-nio-9898-exec-3] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 08:32:01.327  INFO 109897 --- [http-nio-9898-exec-5] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 08:32:01.901  INFO 109897 --- [http-nio-9898-exec-7] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 08:32:02.375  INFO 109897 --- [http-nio-9898-exec-9] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 08:32:02.855  INFO 109897 --- [http-nio-9898-exec-1] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 08:32:05.902  INFO 109897 --- [http-nio-9898-exec-3] c.j.elk.ElkStackExampleApplication       : user found : User(id=3, name=Rony)
+2026-05-24 08:32:06.852  INFO 109897 --- [http-nio-9898-exec-5] c.j.elk.ElkStackExampleApplication       : user found : User(id=3, name=Rony)
+2026-05-24 08:32:07.927  INFO 109897 --- [http-nio-9898-exec-7] c.j.elk.ElkStackExampleApplication       : user found : User(id=3, name=Rony)
+2026-05-24 08:32:12.466  INFO 109897 --- [http-nio-9898-exec-9] c.j.elk.ElkStackExampleApplication       : user found : User(id=4, name=mak)
+2026-05-24 08:32:13.614  INFO 109897 --- [http-nio-9898-exec-1] c.j.elk.ElkStackExampleApplication       : user found : User(id=4, name=mak)
+2026-05-24 08:32:14.158  INFO 109897 --- [http-nio-9898-exec-3] c.j.elk.ElkStackExampleApplication       : user found : User(id=4, name=mak)
+2026-05-24 08:32:14.670  INFO 109897 --- [http-nio-9898-exec-5] c.j.elk.ElkStackExampleApplication       : user found : User(id=4, name=mak)
+2026-05-24 08:32:18.516  INFO 109897 --- [http-nio-9898-exec-7] c.j.elk.ElkStackExampleApplication       : user found : User(id=1, name=John)
+2026-05-24 08:32:19.613  INFO 109897 --- [http-nio-9898-exec-9] c.j.elk.ElkStackExampleApplication       : user found : User(id=1, name=John)
+2026-05-24 08:32:20.153  INFO 109897 --- [http-nio-9898-exec-1] c.j.elk.ElkStackExampleApplication       : user found : User(id=1, name=John)
+2026-05-24 08:32:22.883 ERROR 109897 --- [http-nio-9898-exec-3] c.j.elk.ElkStackExampleApplication       : User Not Found with ID : 5
+2026-05-24 08:32:24.628 ERROR 109897 --- [http-nio-9898-exec-5] c.j.elk.ElkStackExampleApplication       : User Not Found with ID : 5
+2026-05-24 08:32:25.098 ERROR 109897 --- [http-nio-9898-exec-7] c.j.elk.ElkStackExampleApplication       : User Not Found with ID : 5
+2026-05-24 08:50:10.294  INFO 109897 --- [http-nio-9898-exec-1] c.j.elk.ElkStackExampleApplication       : user found : User(id=1, name=John)
+2026-05-24 08:50:14.320  INFO 109897 --- [http-nio-9898-exec-3] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 08:50:22.117  INFO 109897 --- [http-nio-9898-exec-6] c.j.elk.ElkStackExampleApplication       : user found : User(id=3, name=Rony)
+2026-05-24 08:50:30.745  INFO 109897 --- [http-nio-9898-exec-8] c.j.elk.ElkStackExampleApplication       : user found : User(id=3, name=Rony)
+2026-05-24 08:50:33.531  INFO 109897 --- [http-nio-9898-exec-9] c.j.elk.ElkStackExampleApplication       : user found : User(id=4, name=mak)
+2026-05-24 08:59:05.101  WARN 109897 --- [http-nio-9898-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: "$$$$$"]
+2026-05-24 09:04:15.058  WARN 109897 --- [http-nio-9898-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: "3458235795825"]
+2026-05-24 09:04:21.422  INFO 109897 --- [http-nio-9898-exec-10] c.j.elk.ElkStackExampleApplication       : user found : User(id=1, name=John)
+2026-05-24 09:04:27.723  INFO 109897 --- [http-nio-9898-exec-1] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 09:04:31.497  INFO 109897 --- [http-nio-9898-exec-3] c.j.elk.ElkStackExampleApplication       : user found : User(id=3, name=Rony)
+2026-05-24 09:04:35.058  INFO 109897 --- [http-nio-9898-exec-5] c.j.elk.ElkStackExampleApplication       : user found : User(id=4, name=mak)
+2026-05-24 09:04:41.306 ERROR 109897 --- [http-nio-9898-exec-7] c.j.elk.ElkStackExampleApplication       : User Not Found with ID : 10000
+2026-05-24 09:04:46.644  WARN 109897 --- [http-nio-9898-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: "kill"]
+2026-05-24 09:42:33.864  INFO 109897 --- [http-nio-9898-exec-1] c.j.elk.ElkStackExampleApplication       : user found : User(id=1, name=John)
+2026-05-24 09:42:37.868  INFO 109897 --- [http-nio-9898-exec-3] c.j.elk.ElkStackExampleApplication       : user found : User(id=2, name=Shyam)
+2026-05-24 09:42:40.394  INFO 109897 --- [http-nio-9898-exec-5] c.j.elk.ElkStackExampleApplication       : user found : User(id=3, name=Rony)
+2026-05-24 09:42:43.619  INFO 109897 --- [http-nio-9898-exec-7] c.j.elk.ElkStackExampleApplication       : user found : User(id=4, name=mak)
+2026-05-24 09:42:55.418 ERROR 109897 --- [http-nio-9898-exec-10] c.j.elk.ElkStackExampleApplication       : User Not Found with ID : 5
+2026-05-24 09:43:03.000  WARN 109897 --- [http-nio-9898-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: "100000000000"]
+2026-05-24 09:43:16.730  WARN 109897 --- [http-nio-9898-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: "1000000000000000000000"]
+2026-05-24 09:43:25.891  WARN 109897 --- [http-nio-9898-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: "********"]
+2026-05-24 09:43:28.060  WARN 109897 --- [http-nio-9898-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: "********"]
+2026-05-24 10:15:39.206  INFO 109897 --- [SpringContextShutdownHook] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'

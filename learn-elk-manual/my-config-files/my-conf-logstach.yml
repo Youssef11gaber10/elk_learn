@@ -1,0 +1,17 @@
+input {
+  beats { port => "5044" }
+}
+output {
+  stdout {
+    codec => rubydebug
+  }
+  elasticsearch {
+    hosts => ["https://localhost:9200"]
+    user => "elastic"
+    password => "dJwbH6-JOK6YVuj+kbiP"
+    ssl_enabled => true
+    ssl_certificate_authorities => ["/home/gaber/learn-elk/learn-elk-manual/apps/elasticsearch-9.4.1/config/certs/http_ca.crt"]
+    index => "spring-boot-app-logs-%{+YYYY.MM.dd}"
+  }
+}
+
